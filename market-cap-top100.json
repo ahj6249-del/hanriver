@@ -32,7 +32,7 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "marketCap": 3024791000000,
+      "marketCap": 3012240000000,
       "price": 125.51,
       "changePercent": -5.504
     },
@@ -200,7 +200,7 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "marketCap": 472907641253,
+      "marketCap": 473636171736,
       "price": 1067.2,
       "changePercent": -1.299
     },
