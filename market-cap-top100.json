@@ -74,7 +74,7 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "marketCap": 1717217871336,
+      "marketCap": 1720939795478,
       "price": 359.73,
       "changePercent": 2.795
     },
@@ -207,7 +207,7 @@
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "marketCap": 449728019027,
+      "marketCap": 449688733236,
       "price": 1013.33,
       "changePercent": 0.15
     },
@@ -249,7 +249,7 @@
     {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
-      "marketCap": 339943519800,
+      "marketCap": 352952328975,
       "price": 112.425,
       "changePercent": 3.79
     },
