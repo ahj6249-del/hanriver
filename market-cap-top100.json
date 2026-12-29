@@ -1,474 +1,474 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "rows": [
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "marketCap": 5023339351940,
-      "price": 345.67,
-      "changePercent": 0.946
+      "marketCap": 4995582884320,
+      "price": 343.76,
+      "changePercent": -0.553
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. Class A",
-      "marketCap": 3601035540000,
-      "price": 292.91,
-      "changePercent": 1.206
+      "marketCap": 3567227040000,
+      "price": 290.16,
+      "changePercent": -0.939
     },
     {
       "ticker": "GOOG",
       "name": "Alphabet Inc. Class C Capital Stock",
-      "marketCap": 3555424800000,
-      "price": 289.2,
-      "changePercent": 1.296
+      "marketCap": 3513133440000,
+      "price": 285.76,
+      "changePercent": -1.189
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "marketCap": 3465285163800,
-      "price": 466.63,
-      "changePercent": 1.395
+      "marketCap": 3443749199599,
+      "price": 463.73,
+      "changePercent": -0.621
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "marketCap": 3403920000000,
-      "price": 141.83,
-      "changePercent": 0.724
+      "marketCap": 3404400000000,
+      "price": 141.85,
+      "changePercent": 0.014
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "marketCap": 2965070654888,
-      "price": 274.21,
-      "changePercent": 0.355
+      "marketCap": 2963232421376,
+      "price": 274.04,
+      "changePercent": -0.062
     },
     {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp. Class A",
-      "marketCap": 2107102034451,
-      "price": 155.15,
-      "changePercent": 0.155
+      "marketCap": 2097866911129,
+      "price": 154.47,
+      "changePercent": -0.438
     },
     {
       "ticker": "ANT",
       "name": "Anthropic, PBC Class A",
-      "marketCap": 2076144819446,
-      "price": 157.05,
-      "changePercent": 2.707
+      "marketCap": 2037940053268,
+      "price": 154.16,
+      "changePercent": -1.84
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "marketCap": 1905840479589,
-      "price": 398.38,
-      "changePercent": -0.318
+      "marketCap": 1933300503568,
+      "price": 404.12,
+      "changePercent": 1.441
     },
     {
       "ticker": "META",
       "name": "Meta Platforms, Inc. Class A",
-      "marketCap": 1883668616923,
-      "price": 736.89,
-      "changePercent": 0.913
+      "marketCap": 1863781059975,
+      "price": 729.11,
+      "changePercent": -1.056
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
-      "marketCap": 1805474222131,
-      "price": 348.11,
-      "changePercent": -0.497
+      "marketCap": 1805059301739,
+      "price": 348.03,
+      "changePercent": -0.023
     },
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "marketCap": 1555489306910,
-      "price": 393.52,
-      "changePercent": -0.127
+      "marketCap": 1525092598305,
+      "price": 385.83,
+      "changePercent": -1.954
     },
     {
       "ticker": "BRK/A",
       "name": "Berkshire Hathaway Inc.",
-      "marketCap": 1297310868000,
-      "price": 882000,
-      "changePercent": 0.333
+      "marketCap": 1301436669570,
+      "price": 884805,
+      "changePercent": 0.318
     },
     {
       "ticker": "BRK/B",
       "name": "Berkshire Hathaway Inc.",
-      "marketCap": 1296958076329,
-      "price": 587.84,
-      "changePercent": 0.413
+      "marketCap": 1299936596679,
+      "price": 589.19,
+      "changePercent": 0.23
     },
     {
       "ticker": "LLY",
       "name": "Eli Lilly and Company",
-      "marketCap": 1269827050294,
-      "price": 1349.81,
-      "changePercent": 1.548
+      "marketCap": 1266468590533,
+      "price": 1346.24,
+      "changePercent": -0.264
     },
     {
       "ticker": "WMT",
       "name": "Walmart Inc.",
-      "marketCap": 987512380980,
-      "price": 124.71,
-      "changePercent": 1.103
+      "marketCap": 984503362418,
+      "price": 124.33,
+      "changePercent": -0.305
     },
     {
       "ticker": "SKHY",
       "name": "SK hynix Inc. American Depositary Shares",
-      "marketCap": 906927341650,
-      "price": 124.43,
-      "changePercent": -2.4
+      "marketCap": 885425809400,
+      "price": 121.48,
+      "changePercent": -2.371
     },
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "marketCap": 859512682224,
-      "price": 760.19,
-      "changePercent": -1.406
+      "marketCap": 843762657016,
+      "price": 746.26,
+      "changePercent": -1.813
     },
     {
       "ticker": "JPM",
       "name": "JP Morgan Chase & Co.",
-      "marketCap": 827222362054,
-      "price": 311.5,
-      "changePercent": 0.812
+      "marketCap": 827009913293,
+      "price": 311.42,
+      "changePercent": -0.026
     },
     {
       "ticker": "V",
       "name": "Visa Inc.",
-      "marketCap": 806695049561,
-      "price": 447.41,
-      "changePercent": 1.509
+      "marketCap": 806100048631,
+      "price": 447.08,
+      "changePercent": -0.074
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "marketCap": 796854353580,
-      "price": 481.1,
-      "changePercent": -1.337
+      "marketCap": 801872995632,
+      "price": 484.13,
+      "changePercent": 0.63
     },
     {
       "ticker": "XOM",
       "name": "ExxonMobil Holdings Corporation",
-      "marketCap": 653328266631,
-      "price": 160.16,
-      "changePercent": 0.616
+      "marketCap": 658386502462,
+      "price": 161.4,
+      "changePercent": 0.774
     },
     {
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "marketCap": 620508294164,
-      "price": 257.76,
-      "changePercent": 0.621
+      "marketCap": 623806309229,
+      "price": 259.13,
+      "changePercent": 0.532
     },
     {
       "ticker": "MA",
       "name": "Mastercard Incorporated",
-      "marketCap": 597182514386,
-      "price": 685.49,
-      "changePercent": 1.8
-    },
-    {
-      "ticker": "GOOGM",
-      "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
-      "marketCap": 537739560000,
-      "price": 43.74,
-      "changePercent": 1.04
-    },
-    {
-      "ticker": "GOOGN",
-      "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock",
-      "marketCap": 529502580000,
-      "price": 43.07,
-      "changePercent": 0.819
-    },
-    {
-      "ticker": "CSCO",
-      "name": "Cisco Systems, Inc. Common Stock (DE)",
-      "marketCap": 525252371554,
-      "price": 133.23,
-      "changePercent": 1.632
+      "marketCap": 594150821509,
+      "price": 682.01,
+      "changePercent": -0.508
     },
     {
       "ticker": "ASML",
       "name": "ASML Holding N.V. New York Registry Shares",
-      "marketCap": 518209467299,
-      "price": 1344.54,
-      "changePercent": -1.5
+      "marketCap": 540397962273,
+      "price": 1402.11,
+      "changePercent": 4.282
+    },
+    {
+      "ticker": "GOOGM",
+      "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
+      "marketCap": 532944900000,
+      "price": 43.35,
+      "changePercent": -0.892
+    },
+    {
+      "ticker": "GOOGN",
+      "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock",
+      "marketCap": 525568500000,
+      "price": 42.75,
+      "changePercent": -0.743
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems, Inc. Common Stock (DE)",
+      "marketCap": 521191649925,
+      "price": 132.2,
+      "changePercent": -0.773
     },
     {
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
-      "marketCap": 517239883462,
-      "price": 292.62,
-      "changePercent": 0.647
+      "marketCap": 518282777082,
+      "price": 293.21,
+      "changePercent": 0.202
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc. Class A",
-      "marketCap": 501560994188,
-      "price": 208.16,
-      "changePercent": 0.159
+      "marketCap": 498332267573,
+      "price": 206.82,
+      "changePercent": -0.644
     },
     {
       "ticker": "COST",
       "name": "Costco Wholesale Corporation",
-      "marketCap": 466765127357,
-      "price": 1051.81,
-      "changePercent": 0.501
+      "marketCap": 467328719367,
+      "price": 1053.08,
+      "changePercent": 0.121
     },
     {
       "ticker": "CVX",
       "name": "Chevron Corporation",
-      "marketCap": 412207890205,
-      "price": 209.73,
-      "changePercent": 0.59
+      "marketCap": 419047557672,
+      "price": 213.21,
+      "changePercent": 1.659
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks, Inc.",
-      "marketCap": 411279950000,
-      "price": 500.95,
-      "changePercent": 0.876
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble Company (The)",
-      "marketCap": 409065546908,
-      "price": 176.49,
-      "changePercent": 0.777
+      "marketCap": 410590310000,
+      "price": 500.11,
+      "changePercent": -0.168
     },
     {
       "ticker": "KO",
       "name": "Coca-Cola Company (The)",
-      "marketCap": 404679952653,
-      "price": 94.07,
-      "changePercent": 0.513
+      "marketCap": 408078455498,
+      "price": 94.86,
+      "changePercent": 0.84
     },
     {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "marketCap": 376859217880,
-      "price": 120.04,
-      "changePercent": 1.884
+      "ticker": "PG",
+      "name": "Procter & Gamble Company (The)",
+      "marketCap": 406423274125,
+      "price": 175.35,
+      "changePercent": -0.646
     },
     {
       "ticker": "GE",
       "name": "GE Aerospace",
-      "marketCap": 372130693791,
-      "price": 360.12,
-      "changePercent": 1.137
+      "marketCap": 371211010581,
+      "price": 359.23,
+      "changePercent": -0.117
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "marketCap": 369544306370,
+      "price": 117.71,
+      "changePercent": -1.941
     },
     {
       "ticker": "MRK",
       "name": "Merck & Company, Inc. Common Stock (new)",
-      "marketCap": 342324016236,
-      "price": 138.86,
-      "changePercent": 0.711
+      "marketCap": 340746258995,
+      "price": 138.22,
+      "changePercent": -0.461
     },
     {
       "ticker": "HD",
       "name": "Home Depot, Inc. (The)",
-      "marketCap": 331686086903,
-      "price": 332.4,
-      "changePercent": 0.299
+      "marketCap": 330837912493,
+      "price": 331.55,
+      "changePercent": -0.256
     },
     {
       "ticker": "BAC",
       "name": "Bank of America Corporation",
-      "marketCap": 327414917335,
-      "price": 47.45,
-      "changePercent": 1.194
+      "marketCap": 325896871353,
+      "price": 47.23,
+      "changePercent": -0.464
     },
     {
       "ticker": "UNH",
       "name": "UnitedHealth Group Incorporated Common Stock (DE)",
-      "marketCap": 313921521764,
-      "price": 350.35,
-      "changePercent": 1.167
+      "marketCap": 318276191653,
+      "price": 355.21,
+      "changePercent": 1.387
     },
     {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "marketCap": 303327050000,
-      "price": 57.07,
-      "changePercent": -1.603
+      "marketCap": 310608600000,
+      "price": 58.44,
+      "changePercent": 2.401
     },
     {
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
-      "marketCap": 296318383651,
-      "price": 234.54,
-      "changePercent": 1.169
+      "marketCap": 296507894001,
+      "price": 234.69,
+      "changePercent": 0.064
     },
     {
       "ticker": "NVS",
       "name": "Novartis AG",
-      "marketCap": 291088538631,
-      "price": 152.55,
-      "changePercent": 0.853
-    },
-    {
-      "ticker": "TM",
-      "name": "Toyota Motor Corporation",
-      "marketCap": 288610355612,
-      "price": 221.43,
-      "changePercent": -0.279
+      "marketCap": 289886403074,
+      "price": 151.92,
+      "changePercent": -0.413
     },
     {
       "ticker": "PM",
       "name": "Philip Morris International Inc",
-      "marketCap": 287369338319,
-      "price": 184.37,
-      "changePercent": 1.152
+      "marketCap": 289442350305,
+      "price": 185.7,
+      "changePercent": 0.721
+    },
+    {
+      "ticker": "TM",
+      "name": "Toyota Motor Corporation",
+      "marketCap": 285547381599,
+      "price": 219.08,
+      "changePercent": -1.061
     },
     {
       "ticker": "RTX",
       "name": "RTX Corporation",
-      "marketCap": 285244743036,
-      "price": 211.38,
-      "changePercent": 0.95
+      "marketCap": 283719875217,
+      "price": 210.25,
+      "changePercent": -0.535
     },
     {
       "ticker": "SHEL",
       "name": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares)",
-      "marketCap": 276991250000,
-      "price": 98.05,
-      "changePercent": 0.595
+      "marketCap": 278319000000,
+      "price": 98.52,
+      "changePercent": 0.479
     },
     {
       "ticker": "AZN",
       "name": "AstraZeneca PLC Ordinary Shares",
-      "marketCap": 276818612847,
-      "price": 178.47,
-      "changePercent": 1.019
-    },
-    {
-      "ticker": "TMO",
-      "name": "Thermo Fisher Scientific Inc",
-      "marketCap": 269835591188,
-      "price": 728.27,
-      "changePercent": 1.18
-    },
-    {
-      "ticker": "CAT",
-      "name": "Caterpillar, Inc.",
-      "marketCap": 269422297768,
-      "price": 588.78,
-      "changePercent": 0.406
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "marketCap": 269333915978,
-      "price": 65.59,
-      "changePercent": 1.297
-    },
-    {
-      "ticker": "HSBC",
-      "name": "HSBC Holdings, plc.",
-      "marketCap": 269208060572,
-      "price": 78.41,
-      "changePercent": 0.371
-    },
-    {
-      "ticker": "IBM",
-      "name": "International Business Machines Corporation",
-      "marketCap": 268915222647,
-      "price": 284.53,
-      "changePercent": 1.589
+      "marketCap": 276368803929,
+      "price": 178.18,
+      "changePercent": -0.162
     },
     {
       "ticker": "TXN",
       "name": "Texas Instruments Incorporated",
-      "marketCap": 268365204106,
-      "price": 293.69,
-      "changePercent": -0.003
+      "marketCap": 269735859580,
+      "price": 295.19,
+      "changePercent": 0.511
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific Inc",
+      "marketCap": 269457665003,
+      "price": 727.25,
+      "changePercent": -0.14
+    },
+    {
+      "ticker": "HSBC",
+      "name": "HSBC Holdings, plc.",
+      "marketCap": 268555726285,
+      "price": 78.22,
+      "changePercent": -0.242
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar, Inc.",
+      "marketCap": 268292040158,
+      "price": 586.31,
+      "changePercent": -0.42
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings, Inc. Class A",
-      "marketCap": 267584080712,
-      "price": 259.64,
-      "changePercent": 1
+      "marketCap": 267213065965,
+      "price": 259.28,
+      "changePercent": -0.139
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines Corporation",
+      "marketCap": 266325591641,
+      "price": 281.79,
+      "changePercent": -0.963
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "marketCap": 265268653334,
+      "price": 64.6,
+      "changePercent": -1.509
     },
     {
       "ticker": "MS",
       "name": "Morgan Stanley",
-      "marketCap": 263952900000,
-      "price": 168.66,
-      "changePercent": 0.56
+      "marketCap": 262841750000,
+      "price": 167.95,
+      "changePercent": -0.421
     },
     {
       "ticker": "AMGN",
       "name": "Amgen Inc.",
-      "marketCap": 257711870296,
-      "price": 476.44,
-      "changePercent": 0.54
+      "marketCap": 256841002797,
+      "price": 474.83,
+      "changePercent": -0.338
     },
     {
       "ticker": "RY",
       "name": "Royal Bank Of Canada",
-      "marketCap": 253696760667,
-      "price": 183.25,
-      "changePercent": 0.4
+      "marketCap": 253156833045,
+      "price": 182.86,
+      "changePercent": -0.213
     },
     {
       "ticker": "SAP",
       "name": "SAP  SE ADS",
-      "marketCap": 251880222687,
-      "price": 205.03,
-      "changePercent": 1.239
-    },
-    {
-      "ticker": "WFC",
-      "name": "Wells Fargo & Company",
-      "marketCap": 239667729309,
-      "price": 79.84,
-      "changePercent": 0.541
-    },
-    {
-      "ticker": "GS",
-      "name": "Goldman Sachs Group, Inc. (The)",
-      "marketCap": 236282726048,
-      "price": 819.19,
-      "changePercent": 0.439
+      "marketCap": 251597666714,
+      "price": 204.8,
+      "changePercent": -0.112
     },
     {
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
-      "marketCap": 234186194924,
-      "price": 297.52,
-      "changePercent": -1.523
+      "marketCap": 239278910308,
+      "price": 303.99,
+      "changePercent": 2.175
+    },
+    {
+      "ticker": "WFC",
+      "name": "Wells Fargo & Company",
+      "marketCap": 238977303736,
+      "price": 79.61,
+      "changePercent": -0.288
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs Group, Inc. (The)",
+      "marketCap": 235757775107,
+      "price": 817.37,
+      "changePercent": -0.222
     },
     {
       "ticker": "LIN",
       "name": "Linde plc Ordinary Shares",
-      "marketCap": 233329330677,
-      "price": 508.25,
-      "changePercent": 0.703
+      "marketCap": 234256679910,
+      "price": 510.27,
+      "changePercent": 0.397
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "marketCap": 232258364030,
+      "price": 185.93,
+      "changePercent": 3.843
     },
     {
       "ticker": "DIS",
       "name": "Walt Disney Company (The)",
-      "marketCap": 232753202858,
-      "price": 136.27,
-      "changePercent": 0.986
+      "marketCap": 231096414080,
+      "price": 135.3,
+      "changePercent": -0.712
     },
     {
       "ticker": "SHOP",
       "name": "Shopify Inc. Class A Subordinate Voting Shares",
-      "marketCap": 231561097120,
-      "price": 179.99,
-      "changePercent": 0.846
-    },
-    {
-      "ticker": "DELL",
-      "name": "Dell Technologies Inc. Class C Common Stock",
-      "marketCap": 230526071916,
-      "price": 369.71,
-      "changePercent": 2.478
+      "marketCap": 225231408816,
+      "price": 175.07,
+      "changePercent": -2.733
     },
     {
       "ticker": "CCZ",
@@ -478,228 +478,228 @@
       "changePercent": null
     },
     {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation",
-      "marketCap": 223664067550,
-      "price": 179.05,
-      "changePercent": -1.23
+      "ticker": "DELL",
+      "name": "Dell Technologies Inc. Class C Common Stock",
+      "marketCap": 222993803520,
+      "price": 357.63,
+      "changePercent": -3.267
     },
     {
       "ticker": "GEV",
       "name": "GE Vernova Inc.",
-      "marketCap": 215378315687,
-      "price": 813.74,
-      "changePercent": -0.126
+      "marketCap": 216000306792,
+      "price": 816.09,
+      "changePercent": 0.289
     },
     {
       "ticker": "MUFG",
       "name": "Mitsubishi UFJ Financial Group, Inc.",
-      "marketCap": 214748095093,
-      "price": 19.04,
-      "changePercent": 0.316
+      "marketCap": 214184155768,
+      "price": 18.99,
+      "changePercent": -0.263
     },
     {
       "ticker": "VZ",
       "name": "Verizon Communications Inc.",
-      "marketCap": 212576448653,
-      "price": 51.29,
-      "changePercent": 0.845
-    },
-    {
-      "ticker": "BABA",
-      "name": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
-      "marketCap": 206613832475,
-      "price": 85.29,
-      "changePercent": 0.2
+      "marketCap": 212742232587,
+      "price": 51.33,
+      "changePercent": 0.078
     },
     {
       "ticker": "AXP",
       "name": "American Express Company",
-      "marketCap": 205631481840,
-      "price": 306.66,
-      "changePercent": 1.362
+      "marketCap": 205765592243,
+      "price": 306.86,
+      "changePercent": 0.065
     },
     {
       "ticker": "GILD",
       "name": "Gilead Sciences, Inc.",
-      "marketCap": 202584505825,
-      "price": 163.33,
-      "changePercent": 0.84
+      "marketCap": 205400074478,
+      "price": 165.6,
+      "changePercent": 1.39
     },
     {
       "ticker": "MCD",
       "name": "McDonald's Corporation",
-      "marketCap": 202581395070,
-      "price": 287.03,
-      "changePercent": 0.769
+      "marketCap": 203131907171,
+      "price": 287.81,
+      "changePercent": 0.272
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+      "marketCap": 201696185859,
+      "price": 83.26,
+      "changePercent": -2.38
     },
     {
       "ticker": "ARM",
       "name": "Arm Holdings plc American Depositary Shares",
-      "marketCap": 196626770017,
-      "price": 184.79,
-      "changePercent": -1.498
-    },
-    {
-      "ticker": "WELL",
-      "name": "Welltower Inc.",
-      "marketCap": 195734447547,
-      "price": 266.81,
-      "changePercent": 1.522
-    },
-    {
-      "ticker": "PEP",
-      "name": "PepsiCo, Inc.",
-      "marketCap": 195644282789,
-      "price": 141.93,
-      "changePercent": 1.596
-    },
-    {
-      "ticker": "BHP",
-      "name": "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)",
-      "marketCap": 193809033469,
-      "price": 76.24,
-      "changePercent": -0.092
+      "marketCap": 199106018754,
+      "price": 187.12,
+      "changePercent": 1.261
     },
     {
       "ticker": "APH",
       "name": "Amphenol Corporation",
-      "marketCap": 193762925422,
-      "price": 78.47,
-      "changePercent": 0.204
+      "marketCap": 195071633852,
+      "price": 79,
+      "changePercent": 0.675
     },
     {
-      "ticker": "WMB",
-      "name": "Williams Companies, Inc. (The)",
-      "marketCap": 189998923950,
-      "price": 74.81,
-      "changePercent": 1.327
+      "ticker": "PEP",
+      "name": "PepsiCo, Inc.",
+      "marketCap": 194830993654,
+      "price": 141.34,
+      "changePercent": -0.416
+    },
+    {
+      "ticker": "WELL",
+      "name": "Welltower Inc.",
+      "marketCap": 194626696654,
+      "price": 265.3,
+      "changePercent": -0.566
+    },
+    {
+      "ticker": "BHP",
+      "name": "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)",
+      "marketCap": 193986979854,
+      "price": 76.31,
+      "changePercent": 0.092
     },
     {
       "ticker": "KOF",
       "name": "Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares, each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)",
-      "marketCap": 188755577121,
-      "price": 112.31,
-      "changePercent": -0.32
+      "marketCap": 189209356890,
+      "price": 112.58,
+      "changePercent": 0.24
+    },
+    {
+      "ticker": "WMB",
+      "name": "Williams Companies, Inc. (The)",
+      "marketCap": 188475072134,
+      "price": 74.21,
+      "changePercent": -0.802
     },
     {
       "ticker": "ABT",
       "name": "Abbott Laboratories",
-      "marketCap": 187101651156,
-      "price": 108.03,
-      "changePercent": 1.18
-    },
-    {
-      "ticker": "C",
-      "name": "Citigroup, Inc.",
-      "marketCap": 185746544000,
-      "price": 112.22,
-      "changePercent": 0.664
+      "marketCap": 186218360940,
+      "price": 107.52,
+      "changePercent": -0.472
     },
     {
       "ticker": "TTE",
       "name": "TotalEnergies SE Ordinary Shares",
-      "marketCap": 185283704396,
-      "price": 84.92,
-      "changePercent": 0.795
+      "marketCap": 185960081555,
+      "price": 85.23,
+      "changePercent": 0.365
     },
     {
-      "ticker": "TMUS",
-      "name": "T-Mobile US, Inc.",
-      "marketCap": 183137634800,
-      "price": 172.89,
-      "changePercent": 2.012
+      "ticker": "C",
+      "name": "Citigroup, Inc.",
+      "marketCap": 185465160000,
+      "price": 112.05,
+      "changePercent": -0.151
     },
     {
       "ticker": "KLAC",
       "name": "KLA Corporation",
-      "marketCap": 180590593491,
-      "price": 138.6,
-      "changePercent": -1.401
+      "marketCap": 184707954786,
+      "price": 141.76,
+      "changePercent": 2.28
     },
     {
-      "ticker": "TD",
-      "name": "Toronto Dominion Bank (The)",
-      "marketCap": 178357996330,
-      "price": 109.85,
-      "changePercent": 0.641
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "marketCap": 176400200000,
-      "price": 164.86,
-      "changePercent": 0.408
-    },
-    {
-      "ticker": "BLK",
-      "name": "BlackRock, Inc.",
-      "marketCap": 176356179485,
-      "price": 1142.03,
-      "changePercent": 1.09
-    },
-    {
-      "ticker": "NEE",
-      "name": "NextEra Energy, Inc.",
-      "marketCap": 176068842814,
-      "price": 83.95,
-      "changePercent": 0.503
+      "ticker": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "marketCap": 181400427784,
+      "price": 171.25,
+      "changePercent": -0.949
     },
     {
       "ticker": "NVO",
       "name": "Novo Nordisk A/S",
-      "marketCap": 175390327897,
-      "price": 39.61,
-      "changePercent": 0.84
+      "marketCap": 179552582586,
+      "price": 40.55,
+      "changePercent": 2.373
+    },
+    {
+      "ticker": "TD",
+      "name": "Toronto Dominion Bank (The)",
+      "marketCap": 177789718691,
+      "price": 109.5,
+      "changePercent": -0.319
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy, Inc.",
+      "marketCap": 176467330963,
+      "price": 84.14,
+      "changePercent": 0.226
+    },
+    {
+      "ticker": "BLK",
+      "name": "BlackRock, Inc.",
+      "marketCap": 176278967774,
+      "price": 1141.53,
+      "changePercent": -0.044
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "marketCap": 175918700000,
+      "price": 164.41,
+      "changePercent": -0.273
     },
     {
       "ticker": "ADI",
       "name": "Analog Devices, Inc.",
-      "marketCap": 173435288719,
-      "price": 359.32,
-      "changePercent": -0.91
-    },
-    {
-      "ticker": "DE",
-      "name": "Deere & Company",
-      "marketCap": 172888167554,
-      "price": 641.24,
-      "changePercent": 0.495
+      "marketCap": 174936412364,
+      "price": 362.43,
+      "changePercent": 0.866
     },
     {
       "ticker": "UNP",
       "name": "Union Pacific Corporation",
-      "marketCap": 172392045682,
-      "price": 290.1,
-      "changePercent": 0.415
+      "marketCap": 174067831855,
+      "price": 292.92,
+      "changePercent": 0.972
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "marketCap": 172359721405,
+      "price": 639.28,
+      "changePercent": -0.306
     },
     {
       "ticker": "DHR",
       "name": "Danaher Corporation",
-      "marketCap": 168488594884,
-      "price": 239.49,
-      "changePercent": 1.204
+      "marketCap": 168214217867,
+      "price": 239.1,
+      "changePercent": -0.163
     },
     {
       "ticker": "APP",
       "name": "Applovin Corporation Class A",
-      "marketCap": 167533003684,
-      "price": 505.65,
-      "changePercent": 1.845
+      "marketCap": 165349591256,
+      "price": 499.06,
+      "changePercent": -1.303
     },
     {
-      "ticker": "SAN",
-      "name": "Banco Santander, S.A. Sponsored ADR (Spain)",
-      "marketCap": 164947414176,
-      "price": 11.45,
-      "changePercent": 0.97
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "marketCap": 164908869640,
+      "price": 24.48,
+      "changePercent": 0.164
     },
     {
       "ticker": "SCHW",
       "name": "Charles Schwab Corporation (The)",
-      "marketCap": 164902776136,
-      "price": 95.54,
-      "changePercent": 0.22
+      "marketCap": 164315933516,
+      "price": 95.2,
+      "changePercent": -0.356
     }
   ]
 }
